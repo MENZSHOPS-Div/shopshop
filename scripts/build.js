@@ -9,7 +9,7 @@ const path = require('path');
 
 const API_URL = process.env.API_URL;
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/'); // ต้องลงท้ายด้วย /
-const SITE_NAME = 'ShopeeCurate';
+const SITE_NAME = 'ShopShop';
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, '_site');
 
@@ -105,9 +105,12 @@ function productPage(p, related) {
 <body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
   <header class="sticky top-0 z-30 bg-white border-b border-outline/40">
     <div class="max-w-6xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between gap-4">
-      <a href="../index.html" class="flex items-center gap-2">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-primary text-white"><span class="material-symbols-outlined">verified</span></span>
-        <span class="font-headline text-lg text-primary">${SITE_NAME}</span>
+           <a href="../index.html" class="flex items-center gap-2">
+        <img src="../img/logo.png" alt="${SITE_NAME}" class="w-10 h-10 object-contain shrink-0">
+        <span class="flex flex-col">
+          <span class="font-headline text-lg text-primary leading-none">${SITE_NAME}</span>
+          <span class="text-xs text-on-variant">ชอบช็อป</span>
+        </span>
       </a>
       <a href="../index.html#products" class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-surface-c hover:bg-surface-high text-sm font-semibold">
         <span class="material-symbols-outlined">arrow_back</span> สินค้าทั้งหมด
