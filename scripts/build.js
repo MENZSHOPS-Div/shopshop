@@ -20,6 +20,7 @@ if (SITE_URL === '/') console.warn('⚠️ ไม่ได้ตั้ง SITE_U
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const baht = (n) => '฿' + Number(n || 0).toLocaleString('th-TH');
 const abs = (p) => (/^https?:\/\//i.test(p) ? p : SITE_URL + String(p || '').replace(/^\.?\//, ''));
+const pageUrl = (slug) => SITE_URL + 'product/' + encodeURIComponent(slug) + '.html'; // รองรับชื่อภาษาไทย
 const rel = (p) => (!p ? '' : /^https?:\/\//i.test(p) ? p : '../' + p.replace(/^\.?\//, '')); // จาก /product/ กลับไปที่ img/
 function normalizeUrl(u) {
   u = String(u || '').trim();
@@ -56,7 +57,7 @@ const HEAD_ASSETS = `
   <style>.material-symbols-outlined{display:inline-block;width:1em;height:1em;line-height:1!important;overflow:hidden;vertical-align:middle}</style>`;
 
 function productPage(p, related) {
-  const url = SITE_URL + 'product/' + p.slug + '.html';
+  const url = pageUrl(p.slug);
   const desc = metaDesc(p);
   const title = `${p.name} ราคา ${baht(p.price)} | ${SITE_NAME}`;
   const mainImg = p.mainImage || p.image1;
@@ -105,7 +106,7 @@ function productPage(p, related) {
 <body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
   <header class="sticky top-0 z-30 bg-white border-b border-outline/40">
     <div class="max-w-6xl mx-auto px-4 md:px-6 py-4 flex items-center justify-between gap-4">
-           <a href="../index.html" class="flex items-center gap-2">
+      <a href="../index.html" class="flex items-center gap-2">
         <img src="../img/logo.png" alt="${SITE_NAME}" class="w-10 h-10 object-contain shrink-0">
         <span class="flex flex-col">
           <span class="font-headline text-lg text-primary leading-none">${SITE_NAME}</span>
@@ -154,7 +155,7 @@ function productPage(p, related) {
     ${related.length ? `<section class="mt-14">
       <h2 class="font-headline text-xl md:text-2xl font-semibold text-primary mb-4">สินค้าอื่นในหมวด ${esc(p.category)}</h2>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        ${related.map((r) => `<a href="${esc(r.slug)}.html" class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col">
+        ${related.map((r) => `<a href="${esc(encodeURIComponent(r.slug))}.html" class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col">
           <div class="aspect-[4/3] bg-surface-low"><img src="${esc(rel(r.mainImage))}" alt="${esc(r.name)}" loading="lazy" class="w-full h-full object-cover" onerror="this.style.visibility='hidden'"></div>
           <div class="p-4 flex flex-col gap-1"><h3 class="font-headline font-medium">${esc(r.name)}</h3><span class="font-headline text-secondary">${baht(r.price)}</span></div>
         </a>`).join('\n        ')}
@@ -209,7 +210,7 @@ function productPage(p, related) {
 
   // sitemap.xml + robots.txt
   const today = new Date().toISOString().slice(0, 10);
-  const urls = [SITE_URL, ...products.map((p) => SITE_URL + 'product/' + p.slug + '.html')];
+  const urls = [SITE_URL, ...products.map((p) => pageUrl(p.slug))];
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
     urls.map((u) => `  <url><loc>${esc(u)}</loc><lastmod>${today}</lastmod></url>`).join('\n') + `\n</urlset>\n`);
