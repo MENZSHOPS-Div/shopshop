@@ -1,0 +1,587 @@
+<!DOCTYPE html><html lang="th" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopeeCurate — แนะนำสินค้าคุณภาพราคาคุ้มค่าจาก Shopee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5ff5c6ff7ce59edc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E36414',
+        'success': '#15803D',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#DCF5FF',
+        'light-secondary': '#A04100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCC',
+        'light-on-secondary-container': '#562000',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCBE',
+        'light-on-tertiary-container': '#2C1600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F1',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2E0',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F1F1EE',
+        'light-inverse-primary': '#9ACEE1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#DCF5FF',
+        'dark-secondary': '#FFB693',
+        'dark-on-secondary': '#562000',
+        'dark-secondary-container': '#EB6A1B',
+        'dark-on-secondary-container': '#230800',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#DDA975',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2E0',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E3E2E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#306576',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Kanit"', 'sans-serif'],
+        'headline': ['"Kanit"', 'sans-serif'],
+        'title': ['"Kanit"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    dialog::backdrop {
+      background: rgba(0, 31, 40, 0.6);
+    }
+    dialog[open] {
+      animation: modalFadeIn 250ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm md:gap-gutter-md">
+        <a href="#intro" class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-md bg-light-primary text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg md:text-headline-sm" aria-hidden="true">verified</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-primary leading-none" data-design-text-token="title-lg">ShopeeCurate</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">คัดสรรของดี Shopee</span>
+          </div>
+        </a>
+
+        <nav aria-label="เมนูหลัก" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#intro" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">แนะนำเว็บไซต์</a>
+          <a href="#products" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">บล็อกรีวิวสินค้า</a>
+          <a href="#trust" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">เกณฑ์การคัดเลือก</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs md:gap-gutter-sm">
+          <a href="#products" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs md:gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary hover:bg-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_mall</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">ดูสินค้าแนะนำ</span>
+          </a>
+
+          <button type="button" id="mobile-menu-btn" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high cursor-pointer transition-colors duration-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="เมนูหลักมือถือ" class="hidden md:hidden border-t border-light-outline-variant/30 bg-light-surface-container-lowest px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#intro" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">แนะนำเว็บไซต์</a>
+        <a href="#products" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">บล็อกรีวิวสินค้า</a>
+        <a href="#trust" class="mobile-nav-link py-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary" data-design-text-token="label-lg">เกณฑ์การคัดเลือก</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Section 1: Website Purpose & Introduction + Image-Only Slide Banner -->
+      <section id="intro" class="bg-light-surface-container-low py-gutter-xl lg:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+
+          <!-- Website Intro Copy -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">แหล่งรวมสินค้าคุณภาพ คัดจากรีวิวจริง</span>
+            </span>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+              ช้อป Shopee อย่างมั่นใจ ได้ของดีในราคาที่คุ้มค่าที่สุด
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              เว็บไซต์นี้จัดทำขึ้นเพื่อช่วยคุณประหยัดเวลาในการค้นหาสินค้าบน Shopee เราคัดกรองเฉพาะสินค้าที่รีวิวดีจริง ใช้งานได้คุ้มราคา และมาจากร้านค้าที่น่าเชื่อถือ พร้อมสรุปจุดเด่นอย่างตรงไปตรงมาเพื่อให้คุณตัดสินใจซื้อได้อย่างสบายใจ
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#products" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-secondary text-light-on-secondary hover:bg-accent transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">สำรวจสินค้าแนะนำ</span>
+              </a>
+
+              <a href="#trust" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">ทำไมต้องเชื่อเรา</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Image-Only Slide Banner (pointing to img/banner-1.png, img/banner-2.png, img/banner-3.png) -->
+          <div class="lg:col-span-7">
+            <div class="relative rounded-xl overflow-hidden bg-light-surface-container-lowest shadow-md aspect-[16/9]" aria-roledescription="carousel" aria-label="แบนเนอร์โปรโมชั่น">
+              <div id="banner-track" class="flex w-full h-full transition-transform duration-surface-enter ease-surface-enter">
+                <!-- Slide 1 -->
+                <div class="w-full h-full shrink-0 relative bg-light-primary-container flex items-center justify-center">
+                  <img src="img/banner-1.png" alt="แบนเนอร์สินค้าแนะนำ 1" class="w-full h-full object-cover" onerror="this.classList.add(&#39;hidden&#39;); this.nextElementSibling.classList.remove(&#39;hidden&#39;);">
+                  <div class="hidden flex flex-col items-center justify-center gap-gutter-sm p-gutter-xl text-center text-light-on-primary-container">
+                    <span class="material-symbols-outlined text-display-lg" aria-hidden="true">image</span>
+                    <span class="font-headline text-title-lg" data-design-text-token="title-lg">Banner Slide 1</span>
+                    <span class="font-body text-body-md opacity-90" data-design-text-token="body-md">พื้นที่แสดงรูปภาพ: img/banner-1.png</span>
+                  </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="w-full h-full shrink-0 relative bg-light-secondary flex items-center justify-center">
+                  <img src="img/banner-2.png" alt="แบนเนอร์สินค้าแนะนำ 2" class="w-full h-full object-cover" onerror="this.classList.add(&#39;hidden&#39;); this.nextElementSibling.classList.remove(&#39;hidden&#39;);">
+                  <div class="hidden flex flex-col items-center justify-center gap-gutter-sm p-gutter-xl text-center text-light-on-secondary">
+                    <span class="material-symbols-outlined text-display-lg" aria-hidden="true">image</span>
+                    <span class="font-headline text-title-lg" data-design-text-token="title-lg">Banner Slide 2</span>
+                    <span class="font-body text-body-md opacity-90" data-design-text-token="body-md">พื้นที่แสดงรูปภาพ: img/banner-2.png</span>
+                  </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="w-full h-full shrink-0 relative bg-light-primary flex items-center justify-center">
+                  <img src="img/banner-3.png" alt="แบนเนอร์สินค้าแนะนำ 3" class="w-full h-full object-cover" onerror="this.classList.add(&#39;hidden&#39;); this.nextElementSibling.classList.remove(&#39;hidden&#39;);">
+                  <div class="hidden flex flex-col items-center justify-center gap-gutter-sm p-gutter-xl text-center text-light-on-primary">
+                    <span class="material-symbols-outlined text-display-lg" aria-hidden="true">image</span>
+                    <span class="font-headline text-title-lg" data-design-text-token="title-lg">Banner Slide 3</span>
+                    <span class="font-body text-body-md opacity-90" data-design-text-token="body-md">พื้นที่แสดงรูปภาพ: img/banner-3.png</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide Controls -->
+              <button type="button" id="banner-prev" aria-label="สไลด์ก่อนหน้า" class="absolute left-2 md:left-3 top-1/2 -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface hover:bg-light-surface-container-lowest shadow-sm inline-flex items-center justify-center cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+              </button>
+              <button type="button" id="banner-next" aria-label="สไลด์ถัดไป" class="absolute right-2 md:right-3 top-1/2 -translate-y-1/2 w-8 h-8 md:w-10 md:h-10 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface hover:bg-light-surface-container-lowest shadow-sm inline-flex items-center justify-center cursor-pointer transition-colors duration-state-change">
+                <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <!-- Slide Indicators -->
+              <div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-inverse-surface/70">
+                <button type="button" data-slide-dot="0" aria-label="สไลด์ที่ 1" class="w-2.5 h-2.5 rounded-full bg-light-surface-container-lowest cursor-pointer transition-opacity"></button>
+                <button type="button" data-slide-dot="1" aria-label="สไลด์ที่ 2" class="w-2.5 h-2.5 rounded-full bg-light-surface-container-lowest/50 cursor-pointer transition-opacity"></button>
+                <button type="button" data-slide-dot="2" aria-label="สไลด์ที่ 3" class="w-2.5 h-2.5 rounded-full bg-light-surface-container-lowest/50 cursor-pointer transition-opacity"></button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section 2: Trust & Curation Methodology Strip -->
+      <section id="trust" class="py-gutter-lg md:py-gutter-xl border-b border-light-outline-variant/30 bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md md:gap-gutter-lg">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">fact_check</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">คัดจากรีวิวผู้ซื้อจริง</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">ตรวจสอบคะแนนร้านค้า 4.8+ และรีวิวรูปถ่ายจริงก่อนนำมาแนะนำ</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-secondary-container text-light-on-secondary-container shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">sell</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">ราคาคุ้มค่า จับต้องได้</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">เปรียบเทียบราคาจากหลายร้าน เพื่อหาดีลที่ดีที่สุดและไม่เกินงบ</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest rounded-lg p-gutter-lg shadow-sm flex items-start gap-gutter-md">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">shield</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">ร้านค้าทางการ &amp; ร้านแนะนำ</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">ลิงก์ตรงไปยัง Shopee Mall หรือร้านค้าที่รับประกันสินค้า</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Product Blog Catalog -->
+      <section id="products" class="py-gutter-xl lg:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-lg md:gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary" data-design-text-token="headline-lg">
+                บล็อกแนะนำสินค้าคัดพิเศษ
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                คลิกที่สินค้าที่สนใจเพื่อดูภาพเพิ่มเติมหลายมุมและรายละเอียดก่อนสั่งซื้อ
+              </p>
+            </div>
+
+            <!-- Category Filter Chips -->
+            <div id="category-filters" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="หมวดหมู่สินค้า">
+              <!-- Category chips generated from column E (Category) -->
+            </div>
+          </div>
+
+          <!-- Product Blog Grid (Populated cleanly via JS for easy Database Integration) -->
+          <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Product cards injected here by JS -->
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+          <span class="font-headline text-title-lg" data-design-text-token="title-lg">ShopeeCurate — คัดสรรของดี Shopee</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+          เว็บไซต์แนะนำสินค้าคุณภาพและราคาคุ้มค่า | ข้อมูลสินค้าพร้อมเชื่อมต่อฐานข้อมูล
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  
+
+  <script>
+    // =========================================================================
+    // 0. CONFIG — วาง URL ของ Web App (Deploy > Web app) ที่ลงท้ายด้วย /exec
+    // =========================================================================
+    const API_URL = 'https://script.google.com/macros/s/XXXXXXXXXXXXXXXX/exec';
+
+    let PRODUCTS = [];
+    let currentCategory = 'all';
+
+    // =========================================================================
+    // 1. IMAGE-ONLY BANNER SLIDER
+    // =========================================================================
+    (function initBannerSlider() {
+      const track = document.getElementById('banner-track');
+      const prevBtn = document.getElementById('banner-prev');
+      const nextBtn = document.getElementById('banner-next');
+      const dots = document.querySelectorAll('[data-slide-dot]');
+      const totalSlides = dots.length;
+      let currentSlide = 0;
+
+      function updateSlider(index) {
+        currentSlide = (index + totalSlides) % totalSlides;
+        track.style.transform = `translateX(-${currentSlide * 100}%)`;
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('bg-light-surface-container-lowest', i === currentSlide);
+          dot.classList.toggle('bg-light-surface-container-lowest/50', i !== currentSlide);
+        });
+      }
+
+      prevBtn.addEventListener('click', () => updateSlider(currentSlide - 1));
+      nextBtn.addEventListener('click', () => updateSlider(currentSlide + 1));
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => updateSlider(Number(dot.dataset.slideDot)));
+      });
+
+      setInterval(() => updateSlider(currentSlide + 1), 5000);
+    })();
+
+    // =========================================================================
+    // 2. HELPERS
+    // =========================================================================
+    const productGrid = document.getElementById('product-grid');
+    const categoryFilters = document.getElementById('category-filters');
+
+    // รูปสำรองเมื่อไม่มีไฟล์ใน img/ หรือช่องรูปว่าง
+    const PLACEHOLDER_IMG = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#EFEEEB"/>' +
+      '<text x="200" y="158" font-family="sans-serif" font-size="18" fill="#70787C" text-anchor="middle">No Image</text></svg>'
+    );
+
+    function escapeHTML(str) {
+      return String(str ?? '').replace(/[&<>"']/g, (c) => (
+        { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+      ));
+    }
+
+    function formatBaht(amount) {
+      return '฿' + Number(amount || 0).toLocaleString('th-TH');
+    }
+
+    function setImage(imgEl, src) {
+      imgEl.onerror = () => { imgEl.onerror = null; imgEl.src = PLACEHOLDER_IMG; };
+      imgEl.src = src || PLACEHOLDER_IMG;
+    }
+
+    function showMessage(icon, text) {
+      productGrid.innerHTML = `
+        <div class="col-span-full flex flex-col items-center justify-center gap-gutter-sm py-section text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-display-lg" aria-hidden="true">${icon}</span>
+          <p class="font-body text-body-lg">${escapeHTML(text)}</p>
+        </div>`;
+    }
+
+    // แปลงแถวจากชีตให้อยู่ในรูปที่หน้าเว็บใช้
+    function mapRow(row) {
+      return {
+        id: row.id,
+        title: row.name,
+        price: row.price,
+        details: row.description,
+        category: row.category,
+        keyword: row.keyword,
+        mainImage: row.mainImage,
+        thumbnails: [row.image1, row.image2, row.image3],
+        link: row.link,
+        slug: row.slug
+      };
+    }
+
+    // =========================================================================
+    // 3. FETCH DATA FROM GOOGLE SHEET (Apps Script Web App)
+    // =========================================================================
+    async function loadProducts() {
+      showMessage('progress_activity', 'กำลังโหลดสินค้า...');
+      try {
+        const res = await fetch(API_URL);
+        const json = await res.json();
+        if (json.status !== 'success') throw new Error(json.message || 'โหลดข้อมูลไม่สำเร็จ');
+
+        PRODUCTS = json.data.map(mapRow);
+        // หมวดหมู่อ้างอิงเฉพาะค่าในคอลัมน์ E (Category) เท่านั้น
+        const categories = json.categories ||
+          [...new Set(PRODUCTS.map((p) => p.category).filter(Boolean))];
+
+        renderCategoryChips(categories);
+        renderProducts('all');
+      } catch (err) {
+        console.error(err);
+        showMessage('error', 'ไม่สามารถโหลดข้อมูลสินค้าได้ กรุณาลองใหม่อีกครั้ง');
+      }
+    }
+
+    // =========================================================================
+    // 4. CATEGORY CHIPS (สร้างจากคอลัมน์ E)
+    // =========================================================================
+    const CHIP_BASE = 'filter-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer';
+    const CHIP_ACTIVE = 'bg-light-primary text-light-on-primary';
+    const CHIP_IDLE = 'bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high';
+
+    function renderCategoryChips(categories) {
+      categoryFilters.innerHTML = '';
+      ['all', ...categories].forEach((cat) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.category = cat;
+        btn.setAttribute('aria-pressed', String(cat === currentCategory));
+        btn.className = `${CHIP_BASE} ${cat === currentCategory ? CHIP_ACTIVE : CHIP_IDLE}`;
+        btn.innerHTML = `<span class="font-label text-label-lg">${cat === 'all' ? 'ทั้งหมด' : escapeHTML(cat)}</span>`;
+        btn.addEventListener('click', () => {
+          currentCategory = cat;
+          categoryFilters.querySelectorAll('.filter-chip').forEach((b) => {
+            const active = b.dataset.category === cat;
+            b.setAttribute('aria-pressed', String(active));
+            b.className = `${CHIP_BASE} ${active ? CHIP_ACTIVE : CHIP_IDLE}`;
+          });
+          renderProducts(cat);
+        });
+        categoryFilters.appendChild(btn);
+      });
+    }
+
+    // =========================================================================
+    // 5. PRODUCT CARDS → ลิงก์ไปหน้าสินค้า product/<slug>.html
+    // =========================================================================
+    function renderProducts(filterCategory = 'all') {
+      const filtered = filterCategory === 'all'
+        ? PRODUCTS
+        : PRODUCTS.filter((item) => item.category === filterCategory);
+
+      if (!filtered.length) {
+        showMessage('inventory_2', 'ยังไม่มีสินค้าในหมวดหมู่นี้');
+        return;
+      }
+
+      productGrid.innerHTML = '';
+
+      filtered.forEach((product) => {
+        const card = document.createElement('a');
+        card.href = `product/${encodeURIComponent(product.slug)}.html`;
+        card.className = 'h-full bg-light-surface-container-lowest rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-state-change flex flex-col text-left';
+
+        // Keyword (คอลัมน์ F) ต่อท้ายรายละเอียด — ตัวหนา + สีเน้น
+        const keywordHTML = product.keyword
+          ? ` <strong class="font-semibold text-accent">${escapeHTML(product.keyword)}</strong>`
+          : '';
+
+        card.innerHTML = `
+          <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+            <img alt="${escapeHTML(product.title)}" class="card-img w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-primary">${escapeHTML(product.category)}</span>
+              <h3 class="font-title text-title-lg text-light-on-surface text-balance">${escapeHTML(product.title)}</h3>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty flex-1">${escapeHTML(product.details)}${keywordHTML}</p>
+            <footer class="pt-gutter-md border-t border-light-outline-variant/30 flex items-center justify-between gap-gutter-md">
+              <span class="font-headline text-headline-sm text-light-secondary tabular-nums">${formatBaht(product.price)}</span>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary">
+                ดูรายละเอียด
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+              </span>
+            </footer>
+          </div>
+        `;
+        setImage(card.querySelector('.card-img'), product.mainImage);
+        productGrid.appendChild(card);
+      });
+    }
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (mobileMenuBtn && mobileNav) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // Start
+    loadProducts();
+  </script>
+
+
+</body></html>
